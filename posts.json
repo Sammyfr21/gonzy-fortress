@@ -1,0 +1,73 @@
+[
+  {
+    "id": "choose-cctv-system",
+    "title": "How to Choose the Right CCTV System for Your Home or Business",
+    "date": "2026-12-08",
+    "cat": "Security",
+    "cover": "",
+    "excerpt": "Cameras, recorders, storage and placement: the key decisions to make before you buy or install a CCTV system.",
+    "body": [
+      "A good CCTV system is not just about buying cameras. The right choices depend on what you want to protect, how much recording history you need and how you want to watch your property.",
+      "## 1. Decide what you need to cover",
+      "Walk around your property and list the entrances, parking areas, stores, cash points and blind spots. Cover the places where people enter or leave first, then add extra cameras where needed.",
+      "## 2. Pick the camera type and quality",
+      "- IP cameras send digital video over a network cable and normally give clearer pictures and easier remote viewing.",
+      "- Analogue cameras connect to a DVR and can be cheaper when upgrading an older system.",
+      "- Choose a resolution that lets you recognise faces and number plates at the distance you need, and check night vision for dark areas.",
+      "## 3. Plan storage",
+      "Recording time depends on the number of cameras, picture quality and hard drive size. Ask your installer to calculate how many days of footage your recorder will keep so you are not surprised later.",
+      "## 4. Think about placement and power",
+      "Mount cameras high enough to be out of easy reach, avoid pointing them straight at the sun, and protect cables from rain and tampering. Make sure each camera has a reliable power source.",
+      "## 5. Set up remote viewing",
+      "A properly configured recorder lets you watch live video and playback from your phone. Always change default passwords and keep the recorder software updated.",
+      "Need a CCTV system installed or checked? Message us on WhatsApp and we will advise you on the right setup."
+    ]
+  },
+  {
+    "id": "starlink-installation-tips",
+    "title": "Getting the Most from Your Starlink Installation",
+    "date": "2026-12-07",
+    "cat": "Internet",
+    "cover": "",
+    "excerpt": "Where to mount the dish, how to avoid obstructions and how to share the connection around your home or business.",
+    "body": [
+      "Starlink delivers internet by satellite, so where you place the dish matters more than almost anything else. A clear view of the sky gives the most stable connection.",
+      "## Choose a clear spot",
+      "Trees, tall buildings and roof edges can block the signal. Use the checker in the Starlink app to scan the sky from the exact place where you plan to mount the dish before you drill any holes.",
+      "## Mount it securely",
+      "Use a proper mount fixed to a strong part of the roof, wall or pole so wind cannot move it. Keep cables neat, protected from sunlight and sealed where they enter the building.",
+      "## Place the router well",
+      "Put the router in a central, raised position, away from thick walls and metal objects, so the Wi-Fi reaches the whole building.",
+      "## Extend the coverage",
+      "- Add extra access points if the building is large or has several floors.",
+      "- Use network cable between the router and access points where possible for the best speed.",
+      "## Troubleshooting tips",
+      "- Restart the equipment by switching it off for a minute before turning it on again.",
+      "- Check the app for obstruction alerts.",
+      "- Make sure cables and connectors are not damaged.",
+      "We install and configure Starlink systems, including network distribution. Message us on WhatsApp to book an installation."
+    ]
+  },
+  {
+    "id": "improve-wifi-coverage",
+    "title": "Five Ways to Improve Wi-Fi Coverage in Your Building",
+    "date": "2026-12-06",
+    "cat": "Networking",
+    "cover": "",
+    "excerpt": "Simple changes that remove weak spots and make your wireless network faster and more reliable.",
+    "body": [
+      "Slow or patchy Wi-Fi is usually a placement and setup problem, not a sign that you need a faster internet plan. These five steps fix most coverage problems.",
+      "## 1. Move the router to the centre",
+      "Place the router as close to the middle of the area as possible and keep it off the floor. Walls, metal cabinets and appliances weaken the signal.",
+      "## 2. Add access points",
+      "In large homes, offices and community spaces, one router is rarely enough. Extra access points spread the signal evenly, and each should be connected by network cable for best results.",
+      "## 3. Use the right band and channel",
+      "The 5 GHz band is faster over short distances, while 2.4 GHz travels further through walls. A good setup uses both and avoids crowded channels.",
+      "## 4. Keep everything updated and secure",
+      "Update the router firmware, change the default admin password and use a strong Wi-Fi password so unknown devices cannot slow down your network.",
+      "## 5. Get a proper survey",
+      "Measuring the signal around the building shows exactly where the weak spots are, so equipment goes in the right places the first time.",
+      "We design and install Wi-Fi networks for homes, businesses and communities. Message us on WhatsApp for advice."
+    ]
+  }
+]
