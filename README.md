@@ -8,7 +8,7 @@ Website of Samuel Kofi Frimpong (Prestea, Ghana). Plain HTML, CSS and JavaScript
 | `portfolio.html` | GONZY FORTRESS business and portfolio |
 | `blog.html` | Blog, with admin panel |
 | `posts.json` | Blog articles (edited by the admin panel) |
-| `assets/` | CV (`Samuel_K_Frimpong_CV.pdf`) and blog cover images |
+| `assets/` | CV (`Samuel_K_Frimpong_CV.pdf`), blog cover images and the GONZY FORTRESS favicon |
 
 All links between the pages open in the same tab.
 
@@ -24,7 +24,9 @@ All links between the pages open in the same tab.
 3. Enter your GitHub username, the repository name, the branch (`main`) and paste the token, then press Connect.
 4. Write the article and press Publish. The panel saves `posts.json` and cover images to the repository. GitHub Pages shows the change after about a minute.
 
-Security notes: the token is stored only in the browser you connect from. Use it only on your own devices, press Disconnect when finished on a shared device, and never put the token in the repository. Visitors cannot change anything without a valid token.
+Security notes: the fine-grained GitHub token is stored in browser local storage on the device you connect from. Use a token scoped to this repository with only Contents read/write permission and a short expiry. Disconnect on shared devices and revoke the token if it may have been exposed. For stronger protection, replace the static admin panel with a server-side authenticated publishing flow.
+
+The portfolio enquiry form prepares a message in WhatsApp; visitors must review and send it there. Enquiries are not stored by this static website.
 
 ## Editing other content
-Contact details, stats, testimonials, services and projects are in the data block at the top of the script in `index.html` and `portfolio.html`. Testimonials and stats are samples until replaced with real ones.
+Contact details, services and projects are in the data block at the top of the script in `index.html` and `portfolio.html`. Keep project status and service availability accurate; add testimonials or performance figures only when they are verified and approved for publication.
