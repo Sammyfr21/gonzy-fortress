@@ -12,7 +12,9 @@ Website of Samuel Kofi Frimpong (Prestea, Ghana). Plain HTML, CSS and JavaScript
 | `Samuel_K_Frimpong_CV.pdf` | CV downloaded from the home and portfolio pages |
 | `assets/site.css` | Colours, fonts and layout for all three pages |
 | `assets/img/` | Logo, profile photo and service photos |
-| `assets/` | Also holds the blog cover images and the GONZY FORTRESS favicon |
+| `assets/loader.js` | Loading screen on the home and portfolio pages, shown once per visit |
+| `favicon.ico`, `assets/favicon.svg`, `assets/apple-touch-icon.png` | Browser tab and phone home screen icons |
+| `assets/blog/` | Blog cover images |
 
 All links between the pages open in the same tab.
 
