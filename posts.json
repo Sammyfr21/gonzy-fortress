@@ -1,5 +1,35 @@
 [
   {
+    "id": "news-a-simpler-path-to-electronic-access-control",
+    "title": "A Simpler Path to Electronic Access Control",
+    "date": "2026-12-23",
+    "cat": "Security",
+    "cover": "",
+    "excerpt": "Smartphone credentials and wireless retrofit hardware make electronic access control affordable and scalable for small and midsize businesses.",
+    "body": [
+      "Smartphone credentials and wireless retrofit hardware make electronic access control affordable and scalable for small and midsize businesses."
+    ],
+    "source": {
+      "name": "Security Today",
+      "url": "https://securitytoday.com/articles/2026/12/23/a-simpler-path-to-electronic-access-control.aspx"
+    }
+  },
+  {
+    "id": "news-wireless-connectivity-for-physical-ai-part-one-wha",
+    "title": "Wireless Connectivity for Physical AI Part One: What happens when a warehouse robot loses Wi-Fi?",
+    "date": "2026-12-26",
+    "cat": "Networking",
+    "cover": "",
+    "excerpt": "Physical AI uses artificial intelligence to help machines interpret what their sensors tell them, make decisions, and act in the physical world. What happens when the robot turns out of the aisle and loses contact with the fleet manager?",
+    "body": [
+      "Physical AI uses artificial intelligence to help machines interpret what their sensors tell them, make decisions, and act in the physical world. What happens when the robot turns out of the aisle and loses contact with the fleet manager?"
+    ],
+    "source": {
+      "name": "Wi-Fi NOW",
+      "url": "https://wifinowglobal.com/resources/wireless-connectivity-for-physical-ai-part-one-what-happens-when-a-warehouse-robot-loses-wi-fi/"
+    }
+  },
+  {
     "id": "choose-cctv-system",
     "title": "How to Choose the Right CCTV System for Your Home or Business",
     "date": "2026-12-08",
