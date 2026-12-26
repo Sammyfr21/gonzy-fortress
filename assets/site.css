@@ -97,7 +97,7 @@ html[data-theme=dark] .tg .moon{display:none}
   .hero-s .rib{top:auto;height:var(--rh,520px)}
   .pic,.plate{max-width:340px;margin:auto}
   .plate{padding:40px 30px}
-  .hero-s:has(.plate){--rh:320px}
+  .hero-s:has(.plate){--rh:280px}
 }
 
 /* About */
