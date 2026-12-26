@@ -213,8 +213,7 @@ footer{padding:30px 0;font-size:16px;border-top:1px solid var(--line)}
 html.loading{overflow:hidden}
 html.loading #ld{position:fixed;inset:0;z-index:99;display:grid;place-content:center;justify-items:center;background:var(--bg);color:var(--tx)}
 #ld svg{width:min(230px,56vw);height:auto;overflow:visible;fill:currentColor}
-#ld b{margin-top:26px;font-size:25px;font-weight:600;letter-spacing:-.02em}
-.ld-bar{width:150px;height:4px;margin-top:22px;border-radius:4px;background:var(--line);overflow:hidden}
+.ld-bar{width:150px;height:4px;margin-top:34px;border-radius:4px;background:var(--line);overflow:hidden}
 .ld-bar i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,#78d6ff,#1c8cff 35%,#144ae2 65%,#ff8a5c);transform-origin:0 50%}
 html.opening #ld{transform:translateY(-100%);transition:transform .65s cubic-bezier(.7,0,.2,1) .1s}
 @media(prefers-reduced-motion:no-preference){
@@ -222,7 +221,7 @@ html.opening #ld{transform:translateY(-100%);transition:transform .65s cubic-bez
   .ld-g{animation:ld-g .6s cubic-bezier(.2,.8,.2,1) both}
   .ld-f{animation:ld-f .6s cubic-bezier(.2,.8,.2,1) both}
   .ld-r{animation:ld-r .5s .4s cubic-bezier(.3,1.4,.5,1) both}
-  .ld-w,#ld b{animation:ld-in .4s .8s both}
+  .ld-w{animation:ld-in .4s .8s both}
   .ld-bar i{animation:ld-bar 4.5s cubic-bezier(.1,.75,.3,1) both}
   @keyframes ld-g{from{transform:translateX(-90px);opacity:0}}
   @keyframes ld-f{from{transform:translateX(90px);opacity:0}}
