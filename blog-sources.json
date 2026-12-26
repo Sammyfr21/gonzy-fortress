@@ -1,0 +1,58 @@
+{
+  "postsPerRun": 2,
+  "maxAutoPosts": 30,
+  "maxAgeDays": 14,
+  "skipWords": ["sponsored", "webinar", "podcast", "coupon", "promo code", "deal", "deals", "giveaway", "black friday", "newsletter", "roundup", "christmas", "how to watch", "acquires", "acquisition", "you could win", "sweepstakes", "raises", "seed round", "pre-seed", "crypto", "stablecoin", "onchain", "gift guide"],
+  "categories": [
+    {
+      "name": "Security",
+      "keywords": ["cctv", "camera", "cameras", "video surveillance", "surveillance", "access control", "alarm", "alarms", "intrusion", "nvr", "dvr", "video analytics", "physical security"],
+      "sources": [
+        { "name": "Security Today", "url": "https://securitytoday.com/rss-feeds/news.aspx" },
+        { "name": "SecurityInfoWatch", "url": "https://www.securityinfowatch.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D" }
+      ]
+    },
+    {
+      "name": "Internet",
+      "keywords": ["starlink", "satellite internet", "satellite broadband", "broadband", "direct-to-cell", "direct to cell", "fibre", "internet access", "internet service"],
+      "sources": [
+        { "name": "SpaceNews", "url": "https://spacenews.com/feed/" },
+        { "name": "PCMag", "url": "https://www.pcmag.com/feeds/rss/latest" },
+        { "name": "TechCabal", "url": "https://techcabal.com/feed/" }
+      ]
+    },
+    {
+      "name": "Networking",
+      "keywords": ["wi-fi", "wifi", "wireless", "router", "routers", "access point", "access points", "network", "networks", "networking", "ipv6", "dns", "6 ghz"],
+      "sources": [
+        { "name": "Wi-Fi NOW", "url": "https://wifinowglobal.com/feed/" },
+        { "name": "APNIC Blog", "url": "https://blog.apnic.net/feed/" }
+      ]
+    },
+    {
+      "name": "Cyber Safety",
+      "keywords": ["password", "passwords", "phishing", "scam", "scams", "malware", "ransomware", "vulnerability", "vulnerabilities", "patch", "patches", "encryption", "android", "windows", "wordpress", "whatsapp"],
+      "sources": [
+        { "name": "WeLiveSecurity by ESET", "url": "https://www.welivesecurity.com/en/rss/feed/" },
+        { "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/" }
+      ]
+    },
+    {
+      "name": "Web & Software",
+      "keywords": ["web", "website", "websites", "css", "html", "javascript", "java", "python", "react", "app", "apps", "mobile", "design", "accessibility", "developer", "developers", "software", "database", "git"],
+      "sources": [
+        { "name": "Smashing Magazine", "url": "https://www.smashingmagazine.com/feed/" },
+        { "name": "web.dev", "url": "https://web.dev/static/blog/feed.xml" },
+        { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org/news/rss/" }
+      ]
+    },
+    {
+      "name": "Tech in Africa",
+      "keywords": ["ghana", "ghanaian", "accra", "africa", "african", "nigeria", "nigerian", "kenya", "mobile money", "momo"],
+      "sources": [
+        { "name": "TechCabal", "url": "https://techcabal.com/feed/" },
+        { "name": "Tech In Africa", "url": "https://www.techinafrica.com/feed/" }
+      ]
+    }
+  ]
+}

@@ -79,6 +79,7 @@ function loadLive(){fetch("posts.json?"+Date.now()).then(function(r){return r.ok
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function mins(p){return Math.max(1,Math.round(p.body.join(" ").split(/\s+/).length/200))}
 function fd(d){var x=new Date(d+"T00:00:00");return isNaN(x)?d:x.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"})}
+function src(p){return !!(p.source&&/^https?:\/\//.test(p.source.url))}
 function wa(t){return "https://wa.me/"+WA+"?text="+encodeURIComponent(t)}
 document.querySelectorAll(".wa").forEach(function(a){a.href=wa("Hello! I read your blog on GONZY FORTRESS and would like to talk.")});
 $("yr").textContent=new Date().getFullYear();
@@ -89,14 +90,15 @@ function chips(){var c=$("chips");c.textContent="";["All"].concat(POSTS.map(func
 function cvr(p){var d=el("div","cv");if(p.cover){var i=el("img");i.src=p.cover;i.alt=p.title;i.loading="lazy";d.appendChild(i)}else d.textContent=(p.cat||"B").charAt(0);return d}
 function grid(){var g=$("gr");g.textContent="";var t=term.toLowerCase(),L=POSTS.filter(function(p){return(cat==="All"||p.cat===cat)&&(!t||(p.title+" "+p.excerpt+" "+p.body.join(" ")).toLowerCase().indexOf(t)>-1)});
 if(!L.length){g.appendChild(el("p","empty",POSTS.length?"No articles found.":"No articles yet. Check back soon."));return}
-L.forEach(function(p){var a=el("a","card");a.href="#p-"+p.id;a.appendChild(cvr(p));var b=el("div","cb"),m=el("div","meta");m.appendChild(el("span","tag",p.cat));m.appendChild(document.createTextNode(fd(p.date)+" · "+mins(p)+" min read"));b.appendChild(m);b.appendChild(el("h2",null,p.title));b.appendChild(el("p",null,p.excerpt));b.appendChild(el("span","more","Read article →"));a.appendChild(b);g.appendChild(a)})}
+L.forEach(function(p){var a=el("a","card");a.href="#p-"+p.id;a.appendChild(cvr(p));var b=el("div","cb"),m=el("div","meta");m.appendChild(el("span","tag",p.cat));m.appendChild(document.createTextNode(fd(p.date)+" · "+(src(p)?"From "+p.source.name:mins(p)+" min read")));b.appendChild(m);b.appendChild(el("h2",null,p.title));b.appendChild(el("p",null,p.excerpt));b.appendChild(el("span","more","Read article →"));a.appendChild(b);g.appendChild(a)})}
 function show(){var h=location.hash.replace("#",""),p=POSTS.filter(function(x){return"p-"+x.id===h})[0],box=$("post");
 if(!p){box.hidden=true;$("list").hidden=false;$("skip").href="#top";document.title="Blog | GONZY FORTRESS";return}
 $("list").hidden=true;box.hidden=false;$("skip").href="#post";box.textContent="";document.title=p.title+" | GONZY FORTRESS";
 var a=el("article","art"),back=el("a","btn","← All articles");back.href="#top";a.appendChild(back);
-var m=el("div","meta");m.style.marginTop="26px";m.appendChild(el("span","tag",p.cat));m.appendChild(document.createTextNode(fd(p.date)+" · "+mins(p)+" min read · By "+AUTHOR));a.appendChild(m);a.appendChild(el("h1",null,p.title));
+var m=el("div","meta");m.style.marginTop="26px";m.appendChild(el("span","tag",p.cat));m.appendChild(document.createTextNode(fd(p.date)+" · "+(src(p)?"From "+p.source.name:mins(p)+" min read · By "+AUTHOR)));a.appendChild(m);a.appendChild(el("h1",null,p.title));
 if(p.cover)a.appendChild(cvr(p));
 var ul=null;p.body.forEach(function(l){if(l.indexOf("- ")===0){if(!ul){ul=el("ul");a.appendChild(ul)}ul.appendChild(el("li",null,l.slice(2)));return}ul=null;if(l.indexOf("## ")===0)a.appendChild(el("h2",null,l.slice(3)));else a.appendChild(el("p",null,l))});
+if(src(p)){var sr=el("p"),sl=el("a","btn","Read the full article on "+p.source.name);sl.href=p.source.url;sl.target="_blank";sl.rel="noopener";sr.appendChild(sl);a.appendChild(sr);a.appendChild(el("p","meta","This is a short summary. The full article belongs to "+p.source.name+"."))}
 var relatedPosts=POSTS.filter(function(other){return other.id!==p.id});relatedPosts.sort(function(x,y){return(y.cat===p.cat?1:0)-(x.cat===p.cat?1:0)});relatedPosts=relatedPosts.slice(0,2);if(relatedPosts.length){var related=el("aside","related"),relHeading=el("h2",null,"More to explore");relHeading.id="related-heading";related.setAttribute("aria-labelledby","related-heading");related.appendChild(relHeading);var relatedList=el("div","related-list");relatedPosts.forEach(function(other){var link=el("a","related-link");link.href="#p-"+other.id;link.appendChild(el("span","tag",other.cat));link.appendChild(el("strong",null,other.title));link.appendChild(el("span","related-excerpt",other.excerpt));relatedList.appendChild(link)});related.appendChild(relatedList);a.appendChild(related)}
 var c=el("div","cta");c.appendChild(el("h3",null,"Need help with this?"));var cp=el("p",null,"Chat with GONZY FORTRESS on WhatsApp for advice or a quote.");cp.style.margin="6px 0 14px";c.appendChild(cp);var cb=el("a","btn p","Chat on WhatsApp");cb.target="_blank";cb.rel="noopener";cb.href=wa("Hello! I read your article \""+p.title+"\" and would like to talk.");c.appendChild(cb);a.appendChild(c);
 var bar=el("div","bar"),sh=el("a","btn","Share on WhatsApp");sh.target="_blank";sh.rel="noopener";sh.href="https://wa.me/?text="+encodeURIComponent(p.title+" - "+location.href);bar.appendChild(sh);var cl=el("button","btn","Copy link");cl.type="button";cl.onclick=function(){try{navigator.clipboard.writeText(location.href).then(function(){cl.textContent="Link copied"},function(){cl.textContent="Copy failed"})}catch(e){cl.textContent="Copy failed"}};bar.appendChild(cl);a.appendChild(bar);box.appendChild(a);window.scrollTo(0,0)}
@@ -143,6 +145,7 @@ pb.onclick=function(){var t=ti.value.trim(),c2=ct.value.trim()||"General",lines=
 if(t.length<3){msg("Please enter a title.");return}if(lines.join(" ").length<20){msg("Please write the article text.");return}
 var first=lines.filter(function(x){return x.indexOf("#")!==0&&x.indexOf("- ")!==0})[0]||t,id=editId||slug(t);
 var p={id:id,title:t,date:dt.value||new Date().toISOString().slice(0,10),cat:c2,cover:cover,excerpt:ex.value.trim()||first.slice(0,150),body:lines};
+var old=POSTS.filter(function(x){return x.id===id})[0];if(old&&old.source)p.source=old.source;
 pb.disabled=true;msg("Saving to GitHub...",1);
 var up=Promise.resolve(cover);if(cover&&cover.indexOf("data:")===0){var path="assets/blog/"+id+"-"+Date.now()+".jpg";up=put(path,cover.split(",")[1],null,"Blog cover: "+t).then(function(){return path})}
 up.then(function(cv){p.cover=cv;return commit(function(l){return editId?l.map(function(x){return x.id===editId?p:x}):[p].concat(l)},(editId?"Blog: edit ":"Blog: add ")+t)}).then(function(){var was=editId;editId=null;cover="";panel();msg(was?"Saved. The live site updates in about a minute.":"Published. The live site updates in about a minute.",1)}).catch(function(e){pb.disabled=false;fail(e)})};

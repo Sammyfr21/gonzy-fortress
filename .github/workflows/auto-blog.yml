@@ -1,0 +1,58 @@
+name: Auto blog posts
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # 6:17 AM in Ghana (UTC), every day
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - blog-sources.json
+      - scripts/auto_blog.py
+      - .github/workflows/auto-blog.yml
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: auto-blog
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Add new articles
+        id: add
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Starts again from the latest version if the admin panel saved something in the meantime.
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 scripts/auto_blog.py
+            git add posts.json scripts/auto-blog-seen.json 2>/dev/null || true
+            if git diff --cached --quiet; then
+              exit 0
+            fi
+            git commit -m "Blog: add articles automatically"
+            if git push origin HEAD:main; then
+              echo "added=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          done
+          exit 1
+
+      # GitHub Pages does not rebuild by itself after a push made by a workflow.
+      - name: Update GitHub Pages
+        if: steps.add.outputs.added == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

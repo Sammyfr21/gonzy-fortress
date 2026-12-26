@@ -7,7 +7,8 @@ Website of Samuel Kofi Frimpong (Prestea, Ghana). Plain HTML, CSS and JavaScript
 | `index.html` | **Home: personal website (opens first)** |
 | `portfolio.html` | GONZY FORTRESS business and portfolio |
 | `blog.html` | Blog, with admin panel |
-| `posts.json` | Blog articles (edited by the admin panel) |
+| `posts.json` | Blog articles (edited by the admin panel and the automatic posts) |
+| `blog-sources.json` | Topics, sources and settings for the automatic posts |
 | `assets/` | CV (`Samuel_K_Frimpong_CV.pdf`), blog cover images and the GONZY FORTRESS favicon |
 
 All links between the pages open in the same tab.
@@ -27,6 +28,14 @@ All links between the pages open in the same tab.
 Security notes: the fine-grained GitHub token is stored in browser local storage on the device you connect from. Use a token scoped to this repository with only Contents read/write permission and a short expiry. Disconnect on shared devices and revoke the token if it may have been exposed. For stronger protection, replace the static admin panel with a server-side authenticated publishing flow.
 
 The portfolio enquiry form prepares a message in WhatsApp; visitors must review and send it there. Enquiries are not stored by this static website.
+
+## Automatic blog posts
+Every morning at about 6:17 AM Ghana time, GitHub runs `.github/workflows/auto-blog.yml`. It checks the sources in `blog-sources.json`, picks up to 2 new articles that match the blog topics, and adds each one to `posts.json` as a short summary with a credit and a link to the original. It uses no paid service and needs no token.
+
+- **Post now:** open **Actions > Auto blog posts > Run workflow**.
+- **Change the topics, sources or number of posts:** edit `blog-sources.json`. `keywords` decides which articles match, `skipWords` blocks unwanted ones, `postsPerRun` is the daily number and `maxAutoPosts` is how many automatic posts stay on the blog. The oldest automatic posts are removed first; articles you write yourself are never removed.
+- **Remove a post:** delete it in the admin panel. It will not be posted again.
+- **Stop it:** open **Actions > Auto blog posts**, then the **...** menu, then **Disable workflow**.
 
 ## Editing other content
 Contact details, services and projects are in the data block at the top of the script in `index.html` and `portfolio.html`. Keep project status and service availability accurate; add testimonials or performance figures only when they are verified and approved for publication.
