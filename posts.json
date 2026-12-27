@@ -1,5 +1,35 @@
 [
   {
+    "id": "news-papercut-ng-mf-servers-targeted-in-ai-assisted-zer",
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "date": "2026-12-24",
+    "cat": "Cyber Safety",
+    "cover": "",
+    "excerpt": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.",
+    "body": [
+      "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers."
+    ],
+    "source": {
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    }
+  },
+  {
+    "id": "news-how-to-dockerize-a-mern-e-commerce-microservices-a",
+    "title": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
+    "date": "2026-12-23",
+    "cat": "Web & Software",
+    "cover": "",
+    "excerpt": "A microservices architecture, often just simply called microservices, is a popular approach to building applications.",
+    "body": [
+      "A microservices architecture, often just simply called microservices, is a popular approach to building applications."
+    ],
+    "source": {
+      "name": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/"
+    }
+  },
+  {
     "id": "news-a-simpler-path-to-electronic-access-control",
     "title": "A Simpler Path to Electronic Access Control",
     "date": "2026-12-23",
