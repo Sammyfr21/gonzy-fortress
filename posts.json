@@ -1,5 +1,35 @@
 [
   {
+    "id": "news-safety-first-wi-fi-halow-warns-road-workers-of-str",
+    "title": "Safety first: Wi-Fi HaLow warns road workers of stray vehicles on New York State toll roads",
+    "date": "2026-12-26",
+    "cat": "Networking",
+    "cover": "",
+    "excerpt": "A new work zone safety system developed by Ai an ClearObject is quite possibly saving lives in New York State. The solution uses Wi-Fi HaLow for wearables connectivity.",
+    "body": [
+      "A new work zone safety system developed by Ai an ClearObject is quite possibly saving lives in New York State. The solution uses Wi-Fi HaLow for wearables connectivity."
+    ],
+    "source": {
+      "name": "Wi-Fi NOW",
+      "url": "https://wifinowglobal.com/news-blog/safety-first-wi-fi-halow-helps-warn-road-workers-of-stray-vehicles-on-new-york-state-toll-roads/"
+    }
+  },
+  {
+    "id": "news-banque-misr-gets-500-million-afc-loan-to-support-e",
+    "title": "Banque Misr Gets $500 Million AFC Loan to Support Egyptian Businesses and Trade",
+    "date": "2026-12-28",
+    "cat": "Tech in Africa",
+    "cover": "",
+    "excerpt": "Banque Misr, among Egypt’s largest lenders, has agreed a $500 million loan with Africa Finance Corporation (AFC). The senior term loan runs for five years and is unsecured, so no specific assets back it. Eligible sectors of the Egyptian economy will receive loans from the facility, which will also fund trade finance.",
+    "body": [
+      "Banque Misr, among Egypt’s largest lenders, has agreed a $500 million loan with Africa Finance Corporation (AFC). The senior term loan runs for five years and is unsecured, so no specific assets back it. Eligible sectors of the Egyptian economy will receive loans from the facility, which will also fund trade finance."
+    ],
+    "source": {
+      "name": "Tech In Africa",
+      "url": "https://www.techinafrica.com/banque-misr-gets-500-million-afc-loan-to-support-egyptian-businesses-and-trade/"
+    }
+  },
+  {
     "id": "news-starlink-on-the-moon-spacex-asks-fcc-to-approve-60",
     "title": "Starlink on the Moon? SpaceX Asks FCC to Approve 605-Satellite Lunarlink Network",
     "date": "2026-12-29",
