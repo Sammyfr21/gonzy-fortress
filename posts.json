@@ -1,5 +1,35 @@
 [
   {
+    "id": "news-how-to-build-a-spin-the-wheel-app-with-html-css-an",
+    "title": "How to Build a Spin the Wheel App with HTML, CSS, and JavaScript",
+    "date": "2026-12-31",
+    "cat": "Web & Software",
+    "cover": "",
+    "excerpt": "A spin-the-wheel picker is one of the most fun and practical front-end projects you can build.",
+    "body": [
+      "A spin-the-wheel picker is one of the most fun and practical front-end projects you can build."
+    ],
+    "source": {
+      "name": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/news/build-a-spin-the-wheel-app-with-html-css-and-javascript/"
+    }
+  },
+  {
+    "id": "news-revisiting-2026-coverage-of-video-surveillance-and",
+    "title": "Revisiting 2026 Coverage of Video Surveillance and Beyond",
+    "date": "2026-12-31",
+    "cat": "Security",
+    "cover": "",
+    "excerpt": "Our year-in-review revisits 10 articles on how video systems were asked to do more, stand up to scrutiny and stay accountable long after installation.",
+    "body": [
+      "Our year-in-review revisits 10 articles on how video systems were asked to do more, stand up to scrutiny and stay accountable long after installation."
+    ],
+    "source": {
+      "name": "SecurityInfoWatch",
+      "url": "https://www.securityinfowatch.com/video-surveillance/article/55427696/revisiting-2026-coverage-of-video-surveillance-and-beyond"
+    }
+  },
+  {
     "id": "news-safety-first-wi-fi-halow-warns-road-workers-of-str",
     "title": "Safety first: Wi-Fi HaLow warns road workers of stray vehicles on New York State toll roads",
     "date": "2026-12-26",
