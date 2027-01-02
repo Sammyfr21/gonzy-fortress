@@ -1,5 +1,35 @@
 [
   {
+    "id": "news-new-vim-flaw-allows-linux-macos-command-execution",
+    "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+    "date": "2026-12-31",
+    "cat": "Cyber Safety",
+    "cover": "",
+    "excerpt": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files.",
+    "body": [
+      "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files."
+    ],
+    "source": {
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+    }
+  },
+  {
+    "id": "news-starlink-review-the-best-internet-service-if-broad",
+    "title": "Starlink Review: The Best Internet Service, If Broadband Can't Reach You",
+    "date": "2026-12-31",
+    "cat": "Internet",
+    "cover": "",
+    "excerpt": "Thanks to constantly improving equipment and infrastructure, Starlink is fast and reliable, solidifying its position as the best satellite internet option for remote and rural areas.",
+    "body": [
+      "Thanks to constantly improving equipment and infrastructure, Starlink is fast and reliable, solidifying its position as the best satellite internet option for remote and rural areas."
+    ],
+    "source": {
+      "name": "PCMag",
+      "url": "https://www.pcmag.com/reviews/starlink"
+    }
+  },
+  {
     "id": "news-how-to-build-a-spin-the-wheel-app-with-html-css-an",
     "title": "How to Build a Spin the Wheel App with HTML, CSS, and JavaScript",
     "date": "2026-12-31",
